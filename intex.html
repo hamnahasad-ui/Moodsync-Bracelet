@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mood Bracelet - Color Changing Bracelet</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #f0f6fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #007acc;
+            color: white;
+            padding: 1.5rem 1rem;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 0.2rem;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        #bracelet-image img {
+            width: 200px;
+            display: block;
+            margin: 0 auto 2rem;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #005fa3;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        ul li {
+            display: flex;
+            align-items: center;
+            width: 45%;
+            margin-bottom: 0.5rem;
+        }
+
+        .color-box {
+            display: inline-block;
+            width: 25px;
+            height: 25px;
+            border-radius: 6px;
+            margin-right: 10px;
+        }
+
+        .blue { background-color: #3b82f6; }
+        .yellow { background-color: #facc15; }
+        .purple { background-color: #8b5cf6; }
+        .green { background-color: #22c55e; }
+        .darkblue { background-color: #1e40af; }
+        .pink { background-color: #ec4899; }
+
+        footer {
+            text-align: center;
+            color: #666;
+            margin: 3rem 0 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mood Bracelet</h1>
+        <p>The bracelet that changes color according to your mood!</p>
+    </header>
+
+    <main>
+        <section id="bracelet-image">
+            <img src="bracelet.jpg" alt="Mood Color Changing Bracelet" />
+        </section>
+
+        <section id="description">
+            <h2>How It Works</h2>
+            <p>
+                Simply wear the bracelet and watch it change colors based on your mood. 
+                The bracelet detects your body temperature using thermochromic pigments embedded in resin, 
+                which reacts to temperature changes to change color.
+            </p>
+        </section>
+
+        <section id="color-meanings">
+            <h2>Emotion Color Chart</h2>
+            <ul>
+                <li><span class="color-box blue"></span> Blue - Calm</li>
+                <li><span class="color-box yellow"></span> Yellow - Stress</li>
+                <li><span class="color-box purple"></span> Purple - Excitement</li>
+                <li><span class="color-box green"></span> Green - Sad</li>
+                <li><span class="color-box darkblue"></span> Dark Blue - Angry</li>
+                <li><span class="color-box pink"></span> Pink - Nervous</li>
+            </ul>
+        </section>
+
+        <section id="emotion-card">
+            <h2>Included Emotion Card</h2>
+            <p>
+                Every bracelet comes with an emotion card to help you interpret the colors and moods.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Mood Bracelet Co.</p>
+    </footer>
+</body>
+</html>
